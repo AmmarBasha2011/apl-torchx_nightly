@@ -2,7 +2,7 @@
   "name": "torchx_nightly",
   "package": "torchx-nightly",
   "version": "1.0.0",
-  "title": "مكتبة torchx_nightly — مكتبة torchx للغة APL للغة APL",
+  "title": "مكتبة torchx_nightly للغة APL",
   "description": "مكتبة torchx للغة APL. كلمات عربية للغة APL تلف حزمة torchx.",
   "entry": "torchx_nightly_funcs.py",
   "license": "PSF-2.0",
